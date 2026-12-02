@@ -496,6 +496,7 @@ code {
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -1px;
+  color: var(--text-primary);
   margin-bottom: 10px;
 }
 

@@ -773,9 +773,7 @@ function App() {
                 <span className="badge badge-pink">{t.hero.badgeLocation}</span>
               </div>
 
-              <h1 className="hero-title">
-                Imanuel Ayub <span className="gradient-text">Flabianos</span>
-              </h1>
+              <h1 className="hero-title">Imanuel Ayub Flabianos</h1>
 
               {/* Animated Typewriter Subtitle */}
               <div className="typewriter-box">
