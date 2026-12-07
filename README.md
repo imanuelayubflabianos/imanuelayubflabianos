@@ -66,6 +66,16 @@
     </picture>
   </a>
 
+  <br />
+
+  <a href="https://github.com/imanuelayubflabianos">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=imanuelayubflabianos&show_icons=true&theme=github_dark&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&border_color=21262d&hide_border=false&count_private=true">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=imanuelayubflabianos&show_icons=true&theme=default&bg_color=ffffff&title_color=0969da&icon_color=0969da&text_color=24292f&border_color=e4e2e2&hide_border=false&count_private=true">
+      <img height="150" src="https://github-readme-stats-eight-theta.vercel.app/api?username=imanuelayubflabianos&show_icons=true&theme=github_dark&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&border_color=21262d&hide_border=false&count_private=true" alt="GitHub Stats" />
+    </picture>
+  </a>
+
 </div>
 
 ---
@@ -83,7 +93,6 @@
 > Let me introduce myself. 
 
 <p>
-  <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   <img src="https://img.shields.io/badge/Status-Learning_%26_Building-00f0ff?style=for-the-badge" alt="Status"/>
   <img src="https://img.shields.io/badge/Location-WNI-ff3366?style=for-the-badge" alt="Location"/>
 </p>
@@ -191,10 +200,6 @@ I'm constantly **learning and building** new projects to sharpen my skills and g
   &nbsp;
   <a href="https://www.linkedin.com/in/imanuel-ayub-flabianos-425595347/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/imanuelayubflabianos">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
   </a>
   &nbsp;
   <a href="mailto:imanuelayub0309@gmail.com">
