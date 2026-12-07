@@ -68,11 +68,11 @@
 
   <br />
 
-  <a href="https://github.com/imanuelayubflabianos">
+  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=imanuelayubflabianos&show_icons=true&theme=github_dark&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&border_color=21262d&hide_border=false&count_private=true">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=imanuelayubflabianos&show_icons=true&theme=default&bg_color=ffffff&title_color=0969da&icon_color=0969da&text_color=24292f&border_color=e4e2e2&hide_border=false&count_private=true">
-      <img height="150" src="https://github-readme-stats-eight-theta.vercel.app/api?username=imanuelayubflabianos&show_icons=true&theme=github_dark&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&border_color=21262d&hide_border=false&count_private=true" alt="GitHub Stats" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=imanuelayubflabianos&theme=tokyonight">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=imanuelayubflabianos&theme=default">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=imanuelayubflabianos&theme=tokyonight" alt="GitHub Stats" />
     </picture>
   </a>
 

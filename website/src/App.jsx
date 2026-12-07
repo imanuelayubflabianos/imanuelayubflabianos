@@ -964,17 +964,9 @@ function App() {
               </div>
             ) : (
               <img
-                src={`https://github-readme-stats-eight-theta.vercel.app/api?username=imanuelayubflabianos&show_icons=true&theme=${
-                  theme === 'dark' ? 'github_dark' : 'default'
-                }&bg_color=${theme === 'dark' ? '0d1117' : 'ffffff'}&title_color=${
-                  theme === 'dark' ? '58a6ff' : '0969da'
-                }&icon_color=${
-                  theme === 'dark' ? '58a6ff' : '0969da'
-                }&text_color=${
-                  theme === 'dark' ? 'c9d1d9' : '24292f'
-                }&border_color=${
-                  theme === 'dark' ? '21262d' : 'e4e2e2'
-                }&hide_border=false&count_private=true`}
+                src={`https://github-profile-summary-cards.vercel.app/api/cards/stats?username=imanuelayubflabianos&theme=${
+                  theme === 'dark' ? 'tokyonight' : 'default'
+                }`}
                 alt="Imanuel Ayub Flabianos GitHub Stats"
                 className="activity-img"
                 loading="lazy"
