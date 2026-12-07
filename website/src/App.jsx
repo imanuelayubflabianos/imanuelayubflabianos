@@ -949,40 +949,6 @@ function App() {
             </div>
           </div>
         </div>
-
-        {/* 5. General GitHub Statistics */}
-        <div className="activity-bottom-stats">
-          <a
-            href={gitHubUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="stats-link-card"
-          >
-            {imgErrors['stats'] ? (
-              <div className="activity-fallback-box">
-                <p>{t.activity.statsFallback}</p>
-              </div>
-            ) : (
-              <img
-                src={`https://github-readme-stats-eight-theta.vercel.app/api?username=imanuelayubflabianos&show_icons=true&theme=${
-                  theme === 'dark' ? 'github_dark' : 'default'
-                }&bg_color=${theme === 'dark' ? '0d1117' : 'ffffff'}&title_color=${
-                  theme === 'dark' ? '58a6ff' : '0969da'
-                }&icon_color=${
-                  theme === 'dark' ? '58a6ff' : '0969da'
-                }&text_color=${
-                  theme === 'dark' ? 'c9d1d9' : '24292f'
-                }&border_color=${
-                  theme === 'dark' ? '21262d' : 'e4e2e2'
-                }&hide_border=false&count_private=true`}
-                alt="Imanuel Ayub Flabianos GitHub Stats"
-                className="activity-img"
-                loading="lazy"
-                onError={() => handleImgError('stats')}
-              />
-            )}
-          </a>
-        </div>
       </section>
 
       {/* 3.5 PORTOFOLIO INTRO SECTION WITH CROSS.GIF (Matching README.md) */}

@@ -686,7 +686,6 @@ code {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 20px;
-  margin-bottom: 24px;
 }
 
 @media (max-width: 860px) {
@@ -744,28 +743,6 @@ code {
   height: auto;
   display: block;
   border-radius: 8px;
-}
-
-.activity-bottom-stats {
-  display: flex;
-  justify-content: center;
-  margin-top: 10px;
-}
-
-.stats-link-card {
-  display: block;
-  width: 100%;
-  max-width: 580px;
-  background: var(--bg-card);
-  border: 1px solid var(--border-color);
-  border-radius: 16px;
-  padding: 18px;
-  text-align: center;
-  transition: border-color 0.2s ease;
-}
-
-.stats-link-card:hover {
-  border-color: var(--accent-cyan);
 }
 
 .activity-fallback-box {

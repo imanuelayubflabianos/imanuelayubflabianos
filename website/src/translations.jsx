@@ -46,7 +46,6 @@ export const TRANSLATIONS = {
       commitsTitle: '🍰 Bahasa Teratas per Komit',
       commitsBadge: 'KOMIT',
       commitsFallback: '🍰 Commit Language Breakdown dapat dilihat di GitHub.',
-      statsFallback: '📈 Statistik Komit dan PR Lengkap di GitHub.',
       openRepoBtn: 'Buka Repositori ↗',
     },
     portfolioIntro: {
@@ -231,7 +230,6 @@ export const TRANSLATIONS = {
       commitsTitle: '🍰 Top Languages by Commit',
       commitsBadge: 'COMMITS',
       commitsFallback: '🍰 Commit language breakdown can be viewed on GitHub.',
-      statsFallback: '📈 Detailed commits and PR statistics on GitHub.',
       openRepoBtn: 'Open Repository ↗',
     },
     portfolioIntro: {
