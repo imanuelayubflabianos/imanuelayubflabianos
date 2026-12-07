@@ -753,19 +753,23 @@ code {
 }
 
 .stats-link-card {
-  display: block;
-  width: 100%;
-  max-width: 580px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  max-width: 100%;
   background: var(--bg-card);
   border: 1px solid var(--border-color);
   border-radius: 16px;
-  padding: 18px;
+  padding: 16px;
   text-align: center;
-  transition: border-color 0.2s ease;
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
 .stats-link-card:hover {
-  border-color: var(--accent-cyan);
+  border-color: var(--border-color-hover);
+  transform: translateY(-2px);
 }
 
 .activity-fallback-box {
